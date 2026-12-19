@@ -1,0 +1,65 @@
+{
+  "config": {
+    "datasets": [
+      "heart-statlog",
+      "climate",
+      "wdbc",
+      "ilpd",
+      "australian",
+      "breast-w",
+      "blood-transfusion",
+      "diabetes",
+      "credit-g",
+      "qsar-biodeg",
+      "pc1",
+      "pc4",
+      "kc1",
+      "phoneme",
+      "adult",
+      "vehicle",
+      "cmc",
+      "car",
+      "wine-quality-white"
+    ],
+    "models": [
+      "XGBoost-tuned",
+      "LightGBM-tuned"
+    ],
+    "n_splits": 5,
+    "n_repeats": 2,
+    "max_samples": 5000,
+    "seed": 0,
+    "n_jobs": 1,
+    "fold_jobs": 10,
+    "n_trials": 50,
+    "inner_splits": 3,
+    "out": "results/part2_tuning",
+    "force": false,
+    "models_evaluated": [
+      "XGBoost-tuned",
+      "LightGBM-tuned"
+    ],
+    "models_skipped": {}
+  },
+  "environment": {
+    "python": "3.10.19",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "processor": "arm",
+    "cpu_count": 10,
+    "torch_device": "cpu",
+    "torch_threads": 4,
+    "packages": {
+      "tabicl": "2.1.1",
+      "tabpfn": "8.0.8",
+      "xgboost": "3.2.0",
+      "lightgbm": "4.6.0",
+      "scikit-learn": "1.7.2",
+      "torch": "2.12.1",
+      "numpy": "2.2.5",
+      "pandas": "2.3.3",
+      "scipy": "1.15.3"
+    }
+  },
+  "started": "2026-12-18 09:37:05",
+  "finished": "2026-12-18 22:36:13"
+}

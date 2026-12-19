@@ -1,0 +1,23 @@
+# Données téléchargées (re-téléchargées automatiquement depuis OpenML)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets (token TabPFN, etc.)
+.env
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Notebook de la toute première exploration : gardé en local, pas publié
+notebooks/

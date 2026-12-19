@@ -1,0 +1,15 @@
+# Versions utilisées pour les résultats publiés dans le README (Python 3.10).
+tabicl==2.1.1
+tabpfn==8.0.8
+xgboost==3.2.0
+lightgbm==4.6.0
+scikit-learn==1.7.2
+torch==2.12.1
+numpy==2.2.5
+pandas==2.3.3
+scipy==1.15.3
+matplotlib==3.10.7
+optuna==5.1.0
+# notebooks uniquement
+seaborn==0.13.2
+jupyter
